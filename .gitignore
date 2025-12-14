@@ -1,0 +1,10 @@
+# Ignore raw and large output files
+Raw_Data/
+Output/
+*.sam
+*.bam
+*.fastq
+*.fastq.gz
+*.idx
+*.fai
+.DS_Store
